@@ -1,0 +1,28 @@
+# Ride-Sharing Mobile Application Requirements
+
+## Functional Requirements
+The app shall allow users to register using phone number verification.
+Users shall be able to request rides by entering pickup and destination.
+The system shall match riders with nearby available drivers.
+The application shall calculate estimated fare before booking.
+Drivers shall be able to accept or decline ride requests.
+The app shall provide real-time GPS tracking of the driver.
+Users shall be able to rate drivers after completing a trip.
+The system shall process in-app payments automatically.
+The application shall save favorite locations for quick access.
+Users shall receive push notifications for ride updates.
+
+## Non-Functional Requirements
+The app should be fast and responsive on all devices.
+GPS location accuracy must be within 10 meters.
+The system must handle 100000 concurrent ride requests.
+App startup time should not exceed 3 seconds.
+The interface must be intuitive for users of all ages.
+Payment processing must be secure and PCI compliant.
+The system should work reliably in areas with poor network connectivity.
+Battery consumption should be minimized during GPS tracking.
+The app must be available in multiple languages.
+Driver background checks must be completed before activation.
+Customer support response time should be quick.
+The application shall scale during peak hours like holidays.
+User privacy must be protected according to data protection laws.

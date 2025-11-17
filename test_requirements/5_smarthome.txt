@@ -1,0 +1,28 @@
+# IoT Smart Home System Requirements
+
+## Functional Requirements
+The system shall allow users to control lights remotely via mobile app.
+The application shall enable temperature adjustment through smart thermostats.
+Users shall be able to monitor security cameras in real-time.
+The system shall send alerts when motion is detected.
+The application shall automate routines based on time schedules.
+Users shall be able to lock and unlock doors remotely.
+The system shall monitor energy consumption of connected devices.
+The application shall integrate with voice assistants like Alexa.
+Users shall receive notifications when appliances malfunction.
+The system shall allow grouping of devices by room.
+
+## Non-Functional Requirements
+The system must respond to user commands within 1 second.
+Device communication must be encrypted end-to-end.
+The platform should be reliable with minimal downtime.
+The mobile app interface should be simple and user-friendly.
+The system must work even if internet connection is temporarily lost.
+Battery-powered sensors should last at least 12 months.
+The platform should scale to support 50+ devices per household.
+Setup and configuration should be easy for non-technical users.
+The system must be compatible with major smart home standards.
+Data privacy must be maintained for all user activities.
+Firmware updates should be automatic and seamless.
+The system should recover quickly from power outages.
+Response time for security alerts must be immediate.

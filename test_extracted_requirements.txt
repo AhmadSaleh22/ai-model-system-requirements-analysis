@@ -1,0 +1,16 @@
+The system shall send an SMS to the customer's registered mobile number when a claim is decided to be Total Loss by the surveyor
+The SMS shall contain a secure URL valid for 5 working days
+The URL shall include Total Loss Letter, Workshop Estimate, and Vehicle Photos
+The customer shall be able to select Approve Total Loss or Reject Request Review
+The system shall authenticate the customer through an OTP sent on their registered mobile number
+The system shall record the customer's response and timestamp
+If the customer rejected the Total Loss decision, the case status shall be set on Neutrinos to Total Loss Rejected by the Customer
+If no response is received within 5 working days, the system shall auto-approve the claim
+The auto-approval shall be logged with timestamp
+The system shall capture a digital signature upon approval
+Signature shall be stored with the approval record
+Email shall be sent to the official contact details of the leasing company
+Email shall include Total Loss Letter, Customer Approval, Workshop Estimate, and Vehicle Photos
+All actions shall be logged with user ID and timestamp
+All documents shall be archived and retrievable
+Audit logs must be immutable and accessible to authorized users only

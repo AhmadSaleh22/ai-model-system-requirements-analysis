@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(pip3 --version:*)",
+      "Bash(pip3 install:*)",
+      "Bash(python3:*)",
+      "Bash(source venv/bin/activate)",
+      "Bash(pip install:*)",
+      "Bash(chmod:*)",
+      "Bash(tree:*)",
+      "Bash(awk:*)",
+      "Bash(lsof:*)",
+      "Bash(python app.py:*)",
+      "Bash(kill:*)",
+      "Bash(xargs kill:*)",
+      "Bash(python test_pdf_requirements.py:*)",
+      "Bash(python src/pdf_parser.py:*)",
+      "Bash(python src/pdf_parser_enhanced.py:*)",
+      "Bash(python src/brd_template_enterprise.py:*)",
+      "Bash(pip show:*)",
+      "Bash(brew install:*)",
+      "Bash(curl:*)",
+      "Bash(python test_export.py:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

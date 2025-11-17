@@ -1,0 +1,43 @@
+ERROR ANALYSIS & CONFUSION MATRIX RESULTS
+================================================================================
+
+BINARY CLASSIFICATION
+--------------------------------------------------------------------------------
+Accuracy: 0.9072
+Precision: 0.8919
+Recall: 0.9429
+F1-Score: 0.9167
+
+Confusion Matrix:
+TN=77, FP=12, FN=6, TP=99
+
+Type 1 Errors: 12
+Type 2 Errors: 6
+
+MULTI-CLASS NFR CLASSIFICATION
+--------------------------------------------------------------------------------
+Overall Accuracy: 0.0000
+
+Per-Class Accuracy:
+  A                   : 0.0000 (7 samples)
+  FT                  : 0.0000 (3 samples)
+  L                   : 0.0000 (4 samples)
+  MN                  : 0.0000 (5 samples)
+  O                   : 0.0000 (12 samples)
+  PE                  : 0.0000 (13 samples)
+  PO                  : 0.0000 (2 samples)
+  SC                  : 0.0000 (1 samples)
+  SE                  : 0.0000 (32 samples)
+  US                  : 0.0000 (18 samples)
+
+Most Confused Pairs:
+  SE              → Security       : 30
+  US              → Usability      : 18
+  PE              → Performance    : 12
+  O               → Operability    : 10
+  A               → Availability   : 6
+  L               → Legal          : 4
+  MN              → Maintainability: 4
+  FT              → Fault-tolerance: 3
+  O               → Security       : 2
+  PO              → Portability    : 2

@@ -1,0 +1,25 @@
+# Sample Requirements for Testing
+
+## E-Commerce System
+The system shall authenticate users via username and password.
+The application should respond quickly to user actions.
+User data must be encrypted using AES-256 encryption.
+The interface should be user-friendly and intuitive.
+The system shall support at least 1000 concurrent users.
+The application must be available 99.9% of the time.
+The system shall process payments securely.
+Page load time must not exceed 3 seconds.
+The system should be scalable to handle increased traffic.
+User passwords must be hashed using bcrypt.
+
+## Healthcare System
+Patient data must comply with HIPAA regulations.
+The system shall maintain an audit log of all data access.
+Medical records must be encrypted at rest and in transit.
+The application should be easy for nurses to use.
+System uptime must be 99.99% during business hours.
+The interface shall be accessible to users with disabilities.
+Response time for critical alerts must be under 1 second.
+The system shall support role-based access control.
+Data backup must occur every 24 hours.
+The application should work on mobile devices.

@@ -1,0 +1,117 @@
+FEATURE IMPORTANCE ANALYSIS RESULTS
+================================================================================
+
+BINARY CLASSIFICATION - TOP NFR FEATURES
+--------------------------------------------------------------------------------
+server                        :   1.1445
+seconds                       :   1.0478
+only                          :   1.0012
+access                        :   0.9506
+should                        :   0.9438
+page                          :   0.9284
+application                   :   0.8928
+within                        :   0.8902
+every                         :   0.8775
+second                        :   0.8756
+use                           :   0.8609
+product shall                 :   0.8458
+minutes                       :   0.7552
+database                      :   0.7407
+using                         :   0.7396
+computer                      :   0.7363
+easy                          :   0.7233
+language                      :   0.7187
+shall use                     :   0.7058
+100                           :   0.6866
+
+BINARY CLASSIFICATION - TOP FR FEATURES
+--------------------------------------------------------------------------------
+meeting                       :  -1.4630
+shall display                 :  -1.3715
+allow                         :  -1.2627
+shall allow                   :  -1.1390
+list                          :  -1.0961
+player                        :  -0.9866
+dispute system                :  -0.9764
+enable                        :  -0.9607
+ability                       :  -0.9541
+display                       :  -0.9483
+equipment                     :  -0.9041
+record                        :  -0.8586
+table                         :  -0.8502
+system shall                  :  -0.8424
+room                          :  -0.8245
+allow user                    :  -0.8101
+vendor                        :  -0.8061
+conference                    :  -0.7886
+lead                          :  -0.7743
+include                       :  -0.7635
+
+MULTI-CLASS - TOP FEATURES PER NFR TYPE
+--------------------------------------------------------------------------------
+
+Security:
+  only                          :   1.6167
+  access                        :   1.3681
+  password                      :   1.3436
+  security                      :   1.2561
+  information                   :   1.0700
+  login                         :   1.0445
+  user                          :   1.0156
+  log                           :   1.0085
+  secure                        :   0.9259
+  ensure                        :   0.9199
+
+Usability:
+  easy                          :   1.2632
+  use                           :   1.1778
+  shall easy                    :   1.0283
+  shall provide                 :   1.0170
+  training                      :   0.9575
+  user                          :   0.9419
+  intuitive                     :   0.8814
+  realtor                       :   0.8655
+  provide                       :   0.7800
+  page                          :   0.7283
+
+Performance:
+  seconds                       :   1.7887
+  second                        :   1.4796
+  time                          :   1.3270
+  load                          :   1.1741
+  let                           :   1.1200
+  shall let                     :   1.1200
+  response                      :   1.0759
+  minutes                       :   0.9697
+  longer                        :   0.9532
+  lead                          :   0.9235
+
+Availability:
+  available                     :   2.1859
+  available use                 :   1.0289
+  should connected              :   1.0113
+  connected                     :   1.0113
+  time                          :   1.0014
+  99                            :   0.9000
+  shall achieve                 :   0.8812
+  achieve                       :   0.8013
+  availability                  :   0.7965
+  shall available               :   0.7608
+
+Operability:
+  interface                     :   1.4764
+  server                        :   1.4760
+  shall interface               :   1.3653
+  web                           :   0.8426
+  shall accessed                :   0.8417
+  operating system              :   0.7847
+  accessed                      :   0.7088
+  corporate                     :   0.7075
+  will used                     :   0.7070
+  microsoft                     :   0.7040
+
+================================================================================
+VOCABULARY STATISTICS
+================================================================================
+Total unique words: 2246
+Total words: 10868

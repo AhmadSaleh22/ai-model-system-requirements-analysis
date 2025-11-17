@@ -1,0 +1,112 @@
+EDGE CASE TESTING RESULTS
+================================================================================
+
+Tests Run: 15
+Passed: 14
+Failed: 0
+Handled: 1
+Warnings: 0
+
+
+Test: Very Short Requirement
+Status: passed
+Classification: Non-Functional
+Quality: Fair
+Issues: 2
+--------------------------------------------------------------------------------
+
+Test: Very Long Requirement
+Status: passed
+Classification: Non-Functional
+Quality: Poor
+Issues: 12
+--------------------------------------------------------------------------------
+
+Test: Technical Jargon
+Status: passed
+Classification: Non-Functional
+Quality: Clear
+Issues: 0
+--------------------------------------------------------------------------------
+
+Test: Ambiguous Pronouns
+Status: passed
+Classification: Non-Functional
+Quality: Fair
+Issues: 2
+--------------------------------------------------------------------------------
+
+Test: Multiple Modal Verbs
+Status: passed
+Classification: Non-Functional
+Quality: Poor
+Issues: 5
+--------------------------------------------------------------------------------
+
+Test: Numbers and Metrics
+Status: passed
+Classification: Non-Functional
+Quality: Clear
+Issues: 0
+--------------------------------------------------------------------------------
+
+Test: Empty/Whitespace
+Status: handled
+Error: Empty input
+--------------------------------------------------------------------------------
+
+Test: Special Characters
+Status: passed
+Classification: Functional
+Quality: Good
+Issues: 1
+--------------------------------------------------------------------------------
+
+Test: Contradictory Terms
+Status: passed
+Classification: Non-Functional
+Quality: Poor
+Issues: 3
+--------------------------------------------------------------------------------
+
+Test: Question Format
+Status: passed
+Classification: Functional
+Quality: Good
+Issues: 1
+--------------------------------------------------------------------------------
+
+Test: Negative Requirement
+Status: passed
+Classification: Non-Functional
+Quality: Clear
+Issues: 0
+--------------------------------------------------------------------------------
+
+Test: Conditional Logic
+Status: passed
+Classification: Non-Functional
+Quality: Good
+Issues: 1
+--------------------------------------------------------------------------------
+
+Test: Passive Voice Chain
+Status: passed
+Classification: Non-Functional
+Quality: Fair
+Issues: 3
+--------------------------------------------------------------------------------
+
+Test: No Modal Verb
+Status: passed
+Classification: Non-Functional
+Quality: Clear
+Issues: 0
+--------------------------------------------------------------------------------
+
+Test: Mixed Languages
+Status: passed
+Classification: Functional
+Quality: Clear
+Issues: 0
+--------------------------------------------------------------------------------

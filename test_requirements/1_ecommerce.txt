@@ -1,0 +1,27 @@
+# E-Commerce Platform Requirements
+
+## Functional Requirements
+The system shall allow users to register with email and password.
+The system shall enable users to browse products by category.
+The application shall provide a shopping cart for adding items.
+The system shall process credit card payments securely.
+Users shall be able to track their order status.
+The system shall send order confirmation emails.
+The application shall allow users to write product reviews.
+The system shall provide a search function for products.
+Users shall be able to save items to a wishlist.
+The system shall calculate shipping costs automatically.
+
+## Non-Functional Requirements
+The application should respond quickly to user interactions.
+User passwords must be encrypted using industry-standard algorithms.
+The system should be easy to navigate for first-time users.
+The platform must be available 99.9% of the time.
+Page load times should not exceed 2 seconds for 90% of requests.
+The system shall support at least 10000 concurrent users.
+The interface must be accessible on mobile devices.
+User data must comply with GDPR regulations.
+The system should scale to handle Black Friday traffic spikes.
+Payment transactions must be PCI-DSS compliant.
+The system must maintain audit logs of all transactions.
+Database backups must occur every 6 hours.

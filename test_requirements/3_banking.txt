@@ -1,0 +1,28 @@
+# Online Banking Application Requirements
+
+## Functional Requirements
+The system shall authenticate users with username, password, and OTP.
+Users shall be able to view account balances and transaction history.
+The application shall enable fund transfers between accounts.
+The system shall allow bill payments to registered payees.
+Users shall be able to apply for loans online.
+The system shall generate monthly account statements.
+The application shall support mobile check deposits.
+Users shall receive SMS alerts for large transactions.
+The system shall allow users to set spending limits.
+The application shall provide investment portfolio management.
+
+## Non-Functional Requirements
+All transactions must be encrypted using TLS 1.3 or higher.
+The system must comply with PCI-DSS and SOX regulations.
+Login sessions should timeout after 5 minutes of inactivity.
+The platform must be available 99.95% of the time.
+Transaction processing must complete within 3 seconds.
+The system shall support 50000 concurrent users during peak hours.
+The interface must be user-friendly for elderly customers.
+All financial data must be encrypted with military-grade encryption.
+The system should prevent fraud through real-time monitoring.
+Audit logs must be immutable and retained for 7 years.
+The application must work seamlessly on mobile devices.
+System performance should remain stable under heavy load.
+Recovery time objective must be less than 4 hours.

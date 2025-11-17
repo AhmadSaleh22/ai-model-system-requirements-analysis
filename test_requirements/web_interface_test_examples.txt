@@ -1,0 +1,265 @@
+================================================================================
+COMPREHENSIVE TEST EXAMPLES FOR WEB INTERFACE
+================================================================================
+
+Copy and paste any of these examples into the Gradio interface at:
+http://localhost:7860
+
+================================================================================
+SET 1: E-COMMERCE REQUIREMENTS (Mixed FR/NFR)
+================================================================================
+
+The system shall allow customers to add items to shopping cart.
+The checkout process must complete within 3 seconds.
+Users shall be able to filter products by price range.
+The system must support 10,000 concurrent users during peak hours.
+Customer payment information shall be encrypted using AES-256.
+The platform shall provide product recommendations based on browsing history.
+All transactions must comply with PCI-DSS standards.
+The mobile app shall work on iOS 14 and above.
+System uptime must be 99.9% excluding scheduled maintenance.
+Users shall receive email confirmation within 5 minutes of purchase.
+
+================================================================================
+SET 2: HEALTHCARE SYSTEM (Medical Records)
+================================================================================
+
+The system shall allow doctors to access patient medical records.
+Patient data must be encrypted both at rest and in transit.
+The application shall generate automated medication reminders.
+Response time for emergency alerts must be under 2 seconds.
+Only authorized medical staff shall access confidential patient information.
+The system shall integrate with existing hospital management software.
+All data access must be logged for HIPAA compliance auditing.
+The interface shall be accessible to users with visual impairments.
+Backup systems shall activate automatically in case of primary system failure.
+The system shall support electronic prescription transmission to pharmacies.
+
+================================================================================
+SET 3: BANKING & FINANCIAL (Security-Focused)
+================================================================================
+
+Users shall authenticate using two-factor authentication.
+The system must prevent unauthorized access to account information.
+Customers shall transfer funds between their accounts.
+Transaction processing time shall not exceed 5 seconds.
+The platform must maintain 99.99% availability during business hours.
+All failed login attempts shall be logged and monitored.
+The mobile banking app shall support biometric authentication.
+ATM withdrawal limits shall be configurable by account type.
+System shall detect and flag suspicious transaction patterns.
+Customer data must be retained for 7 years per regulatory requirements.
+
+================================================================================
+SET 4: EDUCATION PLATFORM (E-Learning)
+================================================================================
+
+Students shall enroll in courses through the online portal.
+The video streaming quality shall adjust based on bandwidth.
+Instructors shall upload course materials in multiple formats.
+The system must support 5,000 simultaneous video streaming sessions.
+Student progress data shall be backed up daily.
+The platform shall be accessible 24/7 with maximum 1 hour downtime per month.
+Assessment results shall be available within 10 seconds of submission.
+The interface shall be intuitive for users of all technical skill levels.
+Course content shall be downloadable for offline access.
+The system shall provide real-time collaboration tools for group projects.
+
+================================================================================
+SET 5: SOCIAL MEDIA APPLICATION (User Engagement)
+================================================================================
+
+Users shall create and edit their personal profiles.
+The news feed shall load within 2 seconds on 4G connections.
+The system shall allow users to share photos and videos.
+Inappropriate content must be filtered automatically.
+The platform must scale to support 1 million daily active users.
+User passwords must meet complexity requirements of 12+ characters.
+The mobile app shall consume less than 50MB of storage.
+Posts shall be delivered to followers in real-time.
+The system must be recoverable within 4 hours of major failure.
+User data shall be exportable in standard JSON format.
+
+================================================================================
+SET 6: IoT SMART HOME (Automation)
+================================================================================
+
+The system shall allow remote control of lighting through mobile app.
+Device response time must be under 500 milliseconds.
+Users shall create custom automation schedules.
+The platform must function during internet outages using local network.
+All device communication shall be encrypted end-to-end.
+The system shall support integration with major voice assistants.
+Firmware updates should install automatically without user intervention.
+Battery-powered sensors must last minimum 18 months.
+The system shall send push notifications for security events.
+The mobile interface should be simple and easy to navigate.
+
+================================================================================
+SET 7: AIRLINE RESERVATION SYSTEM (Travel)
+================================================================================
+
+Customers shall search for flights by date, destination, and price.
+The booking system must handle 50,000 transactions per hour.
+Users shall select seats from an interactive seating chart.
+Search results must display within 3 seconds.
+The system must maintain data consistency across all booking channels.
+Payment processing shall comply with international security standards.
+The mobile app shall work offline for viewing booked itineraries.
+Customer service agents shall access real-time flight status information.
+The system must provide wheelchair accessibility information for all flights.
+Booking confirmation emails shall be sent immediately after purchase.
+
+================================================================================
+SET 8: RIDESHARE/TAXI SERVICE (Transportation)
+================================================================================
+
+Passengers shall request rides through the mobile application.
+Driver location updates must occur every 2 seconds.
+The system shall calculate optimal routes using real-time traffic data.
+Peak hour pricing algorithms should be transparent to users.
+Driver background checks must be completed before account activation.
+The app shall work on devices with as low as 2GB RAM.
+Payment processing must complete within 30 seconds.
+Users shall rate drivers on a 5-star scale after each trip.
+The platform must ensure driver and passenger safety features are accessible.
+Ride history data shall be retained for 3 years.
+
+================================================================================
+SET 9: INVENTORY MANAGEMENT (Warehouse/Retail)
+================================================================================
+
+The system shall track inventory levels in real-time across all locations.
+Stock updates must be synchronized within 5 seconds.
+Users shall generate inventory reports by category, date, or location.
+The system must support barcode and RFID scanning.
+Low stock alerts should be sent automatically when inventory falls below threshold.
+The platform shall integrate with existing ERP systems.
+The system must handle 10,000 SKUs without performance degradation.
+User roles and permissions shall be configurable by administrators.
+All inventory transactions must be auditable for compliance.
+The mobile warehouse app shall function in areas with poor connectivity.
+
+================================================================================
+SET 10: CONTENT MANAGEMENT SYSTEM (Publishing)
+================================================================================
+
+Authors shall create and edit articles using a rich text editor.
+The system shall support version control for all content.
+Published content must be indexed for search within 30 seconds.
+The platform shall serve pages with load time under 1 second.
+Editorial workflow must support multiple approval stages.
+The CMS shall be compatible with major web browsers.
+Media files shall be automatically optimized for web delivery.
+The system must recover from crashes without data loss.
+SEO metadata fields shall be available for all content types.
+The interface should be user-friendly for non-technical editors.
+
+================================================================================
+SET 11: PROJECT MANAGEMENT TOOL (Collaboration)
+================================================================================
+
+Team members shall create and assign tasks to other users.
+Dashboard data shall refresh in real-time without page reload.
+Users shall attach files up to 100MB to tasks.
+The system must support 500 concurrent users per workspace.
+All project data shall be backed up hourly.
+The platform must integrate with Slack, Microsoft Teams, and email.
+Task status changes shall trigger automatic notifications.
+The Gantt chart view should be easy to understand and interact with.
+Mobile and desktop versions shall maintain feature parity.
+Project templates shall be shareable across teams.
+
+================================================================================
+SET 12: EDGE CASES & CHALLENGING REQUIREMENTS (For Testing)
+================================================================================
+
+Be fast.
+The system shall be reliable and perform well under load while maintaining security.
+It should do that when users need it.
+Process data.
+The application must respond quickly to all user requests with minimal delay.
+Users may possibly need to authenticate sometimes.
+The system will handle errors.
+Performance should be good.
+The app must be user-friendly, intuitive, easy to use, and simple.
+The system shall refresh the display every 60 seconds with updated information.
+Security is important and must be maintained always.
+The product needs to work most of the time.
+Data processing should happen fast but accurately.
+The user interface must be accessible, modern, responsive, and mobile-friendly.
+Response time should be reasonable for typical users under normal conditions.
+
+================================================================================
+SET 13: SPECIFIC TECHNICAL REQUIREMENTS (Well-Defined)
+================================================================================
+
+The system shall respond to user queries within 200 milliseconds for 95th percentile.
+The database shall support minimum 10,000 transactions per second with ACID compliance.
+The API shall implement OAuth 2.0 for authentication and authorization.
+The system shall encrypt data using AES-256-GCM with rotating keys every 90 days.
+The application shall support horizontal scaling to 50 nodes.
+The system shall log all security events to a SIEM system in real-time.
+The mobile app shall support offline mode with sync resolution conflicts.
+The system shall achieve Recovery Time Objective (RTO) of 4 hours and Recovery Point Objective (RPO) of 15 minutes.
+The platform shall comply with GDPR, CCPA, and SOC 2 Type II requirements.
+The API shall provide GraphQL endpoint with query complexity limit of 1000.
+
+================================================================================
+SET 14: SINGLE REQUIREMENT TESTS (For Quick Analysis)
+================================================================================
+
+GOOD EXAMPLES (Clear, Specific):
+- The system shall authenticate users using SHA-256 hashed passwords with salt.
+- Page load time must not exceed 3 seconds on a 10 Mbps connection.
+- The database shall back up automatically every 6 hours.
+- Users shall be able to export data in CSV, JSON, or XML format.
+
+AMBIGUOUS EXAMPLES (Should be flagged):
+- The system should be fast enough for most users.
+- It must be reliable.
+- The application should work properly.
+- Users need to be able to do their tasks easily.
+
+MIXED QUALITY EXAMPLES (Some issues):
+- The system should respond quickly when users submit forms.
+- All data must be secure and protected.
+- The interface needs to be user-friendly and intuitive.
+- The system shall be available most of the time during business hours.
+
+================================================================================
+USAGE TIPS FOR WEB INTERFACE TESTING:
+================================================================================
+
+1. FULL BRD GENERATION MODE:
+   - Copy an entire SET (10-15 requirements)
+   - Paste into the text area
+   - Add project name, description, and stakeholders
+   - Click "Generate BRD"
+   - Download the markdown file
+
+2. SINGLE REQUIREMENT ANALYSIS MODE:
+   - Copy ONE requirement
+   - Paste into the single requirement field
+   - Click "Analyze Requirement"
+   - Review classification and ambiguity issues
+
+3. WHAT TO LOOK FOR:
+   - Does it correctly classify FR vs NFR?
+   - Does it detect ambiguous terms (fast, reliable, easy)?
+   - Does it flag weak modals (should, could, may)?
+   - Does it catch missing metrics in performance requirements?
+   - Are the suggestions helpful and actionable?
+
+4. BEST COMPARISONS:
+   - Test SET 12 (Edge Cases) to see error detection
+   - Test SET 13 (Technical) to see it handle well-defined requirements
+   - Compare SET 1 vs SET 6 to see domain differences
+
+5. SCREENSHOT OPPORTUNITIES FOR THESIS:
+   - Full BRD generation with SET 1 (E-Commerce)
+   - Single requirement analysis showing ambiguity detection
+   - Comparison of good vs bad requirement quality
+   - Multi-domain BRD generation results
+
+================================================================================

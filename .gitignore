@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Data files
+*.csv
+*.arff
+*.xlsx
+*.xls
+
+# Models
+models/*.pkl
+models/*.joblib
+
+# Outputs
+outputs/*.md
+outputs/*.pdf
+outputs/*.docx
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Logs
+*.log
+
+# Keep directory structure
+!models/.gitkeep
+!outputs/.gitkeep
+!data/.gitkeep
